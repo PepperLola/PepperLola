@@ -828,7 +828,7 @@
                                     </svg>
                                     <div class="name">
                                         <span>FreeRDP/FreeRDP</span>
-                                        <span>starred 15 hours ago</span>
+                                        <span>starred 23 hours ago</span>
                                     </div>
                                 </div>
                                 <div class="field description">FreeRDP is a free remote desktop protocol library and clients</div>
@@ -881,7 +881,7 @@
                                     </svg>
                                     <div class="name">
                                         <span>zed-industries/zed</span>
-                                        <span>starred 1 day ago</span>
+                                        <span>starred 2 days ago</span>
                                     </div>
                                 </div>
                                 <div class="field description">Code at the speed of thought – Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.</div>
@@ -934,7 +934,7 @@
                                     </svg>
                                     <div class="name">
                                         <span>nginx/nginx</span>
-                                        <span>starred 8 days ago</span>
+                                        <span>starred 9 days ago</span>
                                     </div>
                                 </div>
                                 <div class="field description">The official NGINX Open Source repository.</div>
@@ -1037,7 +1037,7 @@
             </section>
             <footer>
                 <span>These metrics include private contributions</span>
-                <span>Last updated 6 Dec 2026, 04:58:40 (timezone America/Vancouver) with lowlighter/metrics@3.34.0-beta</span>
+                <span>Last updated 6 Dec 2026, 13:11:46 (timezone America/Vancouver) with lowlighter/metrics@3.34.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
