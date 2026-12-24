@@ -850,7 +850,7 @@
                                     </svg>
                                     <div class="name">
                                         <span>FreeRDP/FreeRDP</span>
-                                        <span>starred 18 days ago</span>
+                                        <span>starred 19 days ago</span>
                                     </div>
                                 </div>
                                 <div class="field description">FreeRDP is a free remote desktop protocol library and clients</div>
@@ -1059,7 +1059,7 @@
             </section>
             <footer>
                 <span>These metrics include private contributions</span>
-                <span>Last updated 24 Dec 2026, 11:50:59 (timezone America/Vancouver) with lowlighter/metrics@3.34.0-beta</span>
+                <span>Last updated 24 Dec 2026, 15:58:20 (timezone America/Vancouver) with lowlighter/metrics@3.34.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
