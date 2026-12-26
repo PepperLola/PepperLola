@@ -1011,7 +1011,7 @@
                                     </svg>
                                     <div class="name">
                                         <span>iced-rs/iced</span>
-                                        <span>starred 28 days ago</span>
+                                        <span>starred 29 days ago</span>
                                     </div>
                                 </div>
                                 <div class="field description">A cross-platform GUI library for Rust, inspired by Elm</div>
@@ -1061,7 +1061,7 @@
             </section>
             <footer>
                 <span>These metrics include private contributions</span>
-                <span>Last updated 25 Dec 2026, 21:00:43 (timezone America/Vancouver) with lowlighter/metrics@3.34.0-beta</span>
+                <span>Last updated 26 Dec 2026, 03:36:03 (timezone America/Vancouver) with lowlighter/metrics@3.34.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
